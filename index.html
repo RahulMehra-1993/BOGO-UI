@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGO UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <h2 class="section-title">YAY! It's BOGO</h2>
+
+        <div class="box-container">
+            <!-- BOX 1 -->
+            <div class="box" id="container1">
+                <div class="box-content">
+                    <input title="unit1" type="radio" name="unit" class="toggle" data-target="box1">
+                    <div class="left">
+                        <div class="quantity-off-text">
+                            <span class="units">1 Unit</span><span class="tag">10% Off</span>
+                        </div>
+                        <p style="color: #000000;">Standard Price</p>
+                    </div>
+                    <div class="right">
+                        <div class="price">
+                            <strong>$10.00 USD</strong>
+                            <del>$24.00 USD</del>
+
+                        </div>
+                    </div>
+                </div>
+                <div id="box1" class="expand-area">
+                    <div class="selection">
+                        <p style="margin-top: 30px;">#1</p>
+                        <div>
+                            <label>Size</label>
+                            <select title="Size">
+                                <option>S</option>
+                                <option>M</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Colour</label>
+                            <select title="Colour">
+                                <option>Black</option>
+                                <option>White</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="selection">
+                        <p style="margin-top: 12px;">#2</p>
+                        <div>
+                            <select title="Size">
+                                <option>S</option>
+                                <option>M</option>
+                            </select>
+                        </div>
+                        <div>
+
+                            <select title="Colour">
+                                <option>Colour</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOX 2 (most popular) -->
+            <div class="box" id="container2">
+                <div class="popular">MOST POPULAR</div>
+                <div class="box-content">
+                    <input title="unit2" type="radio" name="unit" class="toggle" data-target="box2">
+                    <div class="left">
+                        <div class="quantity-off-text">
+                            <span class="units">2 Unit</span> <span class="tag">20% Off</span>
+                        </div>
+                        
+                    </div>
+                    <div class="right">
+                        <div class="price">
+                            <strong>$18.00 USD</strong>
+                            <del>$24.00 USD</del>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div id="box2" class="expand-area">
+                    <div class="selection">
+                        <p style="margin-top: 30px;">#1</p>
+                        <div>
+                            <label>Size</label>
+                            <select title="Size">
+                                <option>S</option>
+                                <option>M</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Colour</label>
+                            <select title="Colour">
+                                <option>Black</option>
+                                <option>White</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="selection">
+                        <p style="margin-top: 12px;">#2</p>
+                        <div>
+                            <select title="Size">
+                                <option>S</option>
+                                <option>M</option>
+                            </select>
+                        </div>
+                        <div>
+
+                            <select title="Colour">
+                                <option>Colour</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box" id="container3">
+                <div class="box-content">
+                    <input title="unit3" type="radio" name="unit" class="toggle" data-target="box3">
+                    <div class="left">
+                        <div class="quantity-off-text">
+                            <span class="units">3 Unit</span> <span class="tag">30% Off</span>
+                        </div>
+                    </div>
+                    <div class="right">
+                        <div class="price">
+                            <strong>$24.00 USD</strong>
+                            <del>$24.00 USD</del>
+
+                        </div>
+                    </div>
+                </div>
+                <div id="box3" class="expand-area">
+                    <div class="selection">
+                        <p style="margin-top: 30px;">#1</p>
+                        <div>
+                            <label>Size</label>
+                            <select title="Size">
+                                <option>S</option>
+                                <option>M</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Colour</label>
+                            <select title="Colour">
+                                <option>Black</option>
+                                <option>White</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="selection">
+                        <p style="margin-top: 12px;">#2</p>
+
+                        <div>
+
+                            <select title="Size">
+                                <option>S</option>
+                                <option>M</option>
+                            </select>
+                        </div>
+                        <div>
+
+                            <select title="Colour">
+                                <option>Colour</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="total-box">
+            <span class="delivery-text">Free Delivery</span>
+            <span class="total-text">Total : $18.00 USD</span>
+        </div>
+        <button class="add-to-cart-btn"><span style="font-size:16px;margin-right: 10px;">+</span> Add to Cart</button>
+        <h2 class="footer-text">@ Powered by Plumper</h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
